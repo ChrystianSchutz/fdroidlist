@@ -41,6 +41,7 @@ List of the great apps on opensource (FOSS) app market F-droid (https://f-droid.
 * [ Limbo x86 PC Emulator ](https://f-droid.org/packages/com.limbo.emu.main/) Qemu pc emulator that allow you to use x86 Linux/Windows/DOS on android.
 
 ## Productivity
+* [Mohnish Island](https://github.com/mohnish-ydv/mohnish-island) Dynamic Island-style live activity pill for Android: music, calls, charging with live watts, timers, navigation, OTP pill and offline QR scanner. No INTERNET permission. Available via its own F-Droid repository: https://mohnish-ydv.github.io/mohnish-island-fdroid/repo
 * [Syncthing](https://f-droid.org/en/packages/com.nutomic.syncthingandroid/) Syncthing allows easy synchronization with PC/MAC/LINUX syncthing apps.
 * [BmiCalulator](https://f-droid.org/app/com.zola.bmi)
 * [Termux](https://f-droid.org/app/com.termux) Terminal emulator with packages (node, python, ssh)
